@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Comparar Cartoes Disney Bradesco</title>
+  </head>
+  <body class="compare-page" data-default-card="starwars">
+    <div class="compareBackdrop" aria-hidden="true">
+      <div class="compareBackdrop__layer compareBackdrop__layer--blue"></div>
+      <div class="compareBackdrop__layer compareBackdrop__layer--pink"></div>
+      <div class="compareBackdrop__layer compareBackdrop__layer--black"></div>
+    </div>
+
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="comparar.html" aria-current="page">Comparar</a></li>
+          <li><a href="#rodape">Regulamentos</a></li>
+        </ul>
+      </nav>
+      <div class="brandSlot">
+        <a class="brandLink" href="index.html" aria-label="Voltar para a home">
+          <img src="assets/logo-bradesco-nav.webp" alt="Bradesco" class="logoBradesco" />
+        </a>
+      </div>
+      <div class="headerActions">
+        <img src="assets/lupa.svg" alt="Buscar" />
+        <img src="assets/usuario.svg" alt="Conta" />
+      </div>
+      <button class="menuHamburguer" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <img src="assets/menu.svg" alt="" />
+      </button>
+    </header>
+
+    <div class="mobileMenu" id="mobile-menu" hidden>
+      <button class="mobileMenu__backdrop" type="button" data-mobile-menu-close aria-label="Fechar menu"></button>
+      <div class="mobileMenu__panel">
+        <div class="mobileMenu__panelHeader">
+          <span>Menu</span>
+          <button class="mobileMenu__close" type="button" data-mobile-menu-close aria-label="Fechar menu">×</button>
+        </div>
+        <nav class="mobileMenu__nav" aria-label="Menu mobile">
+          <a href="index.html">Home</a>
+          <a href="comparar.html" aria-current="page">Comparar</a>
+          <a href="#rodape">Regulamentos</a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="compareMain">
+      <section class="compareHero">
+        <div class="compareHero__top">
+          <div class="compareIntro">
+            <span class="compareIntro__eyebrow">Comparar cartoes</span>
+            <h1>Compare os cartoes.</h1>
+            <p>Veja no detalhe o beneficio de cada cartao.</p>
+          </div>
+
+          <div class="compareCharacter" aria-hidden="true">
+            <img
+              class="compareCharacter__image"
+              data-character-key="signature"
+              src="assets/miniecmpara.svg"
+              alt=""
+            />
+            <img
+              class="compareCharacter__image"
+              data-character-key="starwars"
+              src="assets/cartoes-disney-flying-characte_1efd795b65f2.webp"
+              alt=""
+            />
+            <img
+              class="compareCharacter__image"
+              data-character-key="infinite"
+              src="assets/mickey sozinho.svg"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <div class="compareBoard">
+          <div class="compareTableWrap">
+            <table class="compareTable">
+              <thead>
+                <tr class="compareTable__cardRow">
+                  <th class="compareTable__featureCell" scope="col">
+                    <span class="compareTable__eyebrow">Comparativo</span>
+                    <strong>Selecione um cartao para destacar a coluna.</strong>
+                    <p>
+                      A tabela parte da anuidade e segue pelos beneficios que mais
+                      diferenciam cada opcao.
+                    </p>
+                  </th>
+                  <th scope="col" data-card-key="signature">
+                    <div class="compareCardHead">
+                      <button
+                        class="compareCardSelector"
+                        type="button"
+                        data-select-card="signature"
+                        aria-label="Selecionar Disney Signature"
+                      >
+                        <img
+                          src="assets/Cartao_Disney_Visa_Signature_Mickey_e_amigos.webp"
+                          alt="Cartao Disney Signature"
+                        />
+                      </button>
+                      <a
+                        class="botaoPrimario compareCardCta"
+                        href="https://vendaonline.bradescard.com.br/?canal=531&amp;origem=913&amp;tpopto=3&amp;ptovda=https://vendaonline.bradescard.com.br/?canal=531&amp;origem=913&amp;tpopto=3&amp;ptovda=1"
+                      >
+                        Quero esse
+                      </a>
+                      <span class="compareCardHead__title">Disney Signature</span>
+                      <small>Selecione para destacar</small>
+                    </div>
+                  </th>
+                  <th scope="col" data-card-key="starwars">
+                    <div class="compareCardHead">
+                      <button
+                        class="compareCardSelector is-active"
+                        type="button"
+                        data-select-card="starwars"
+                        aria-label="Selecionar Star Wars Signature"
+                      >
+                        <img
+                          src="assets/cartao-star-wars-visa-signature.webp"
+                          alt="Cartao Star Wars Signature"
+                        />
+                      </button>
+                      <a
+                        class="botaoPrimario compareCardCta"
+                        href="https://vendaonline.bradescard.com.br/?canal=531&amp;origem=913&amp;tpopto=3&amp;ptovda=https://vendaonline.bradescard.com.br/?canal=531&amp;origem=913&amp;tpopto=3&amp;ptovda=1"
+                      >
+                        Quero esse
+                      </a>
+                      <span class="compareCardHead__title">Star Wars Signature</span>
+                      <small>Selecione para destacar</small>
+                    </div>
+                  </th>
+                  <th scope="col" data-card-key="infinite">
+                    <div class="compareCardHead">
+                      <button
+                        class="compareCardSelector"
+                        type="button"
+                        data-select-card="infinite"
+                        aria-label="Selecionar Disney Infinite"
+                      >
+                        <img
+                          src="assets/cartao-disney-visa-infinite.webp"
+                          alt="Cartao Disney Infinite"
+                        />
+                      </button>
+                      <a
+                        class="botaoPrimario compareCardCta"
+                        href="https://vendaonline.bradescard.com.br/?canal=531&amp;origem=913&amp;tpopto=3&amp;ptovda=https://vendaonline.bradescard.com.br/?canal=531&amp;origem=913&amp;tpopto=3&amp;ptovda=1"
+                      >
+                        Quero esse
+                      </a>
+                      <span class="compareCardHead__title">Disney Infinite</span>
+                      <small>Selecione para destacar</small>
+                    </div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Anuidade</th>
+                  <td data-card-key="signature">
+                    <span class="compareValue compareValue--price">12x de R$ 60,00</span>
+                  </td>
+                  <td data-card-key="starwars">
+                    <span class="compareValue compareValue--price">12x de R$ 60,00</span>
+                  </td>
+                  <td data-card-key="infinite">
+                    <span class="compareValue compareValue--price">12x de R$ 119,00</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Pontos no dia a dia</th>
+                  <td data-card-key="signature">1% de todas as compras</td>
+                  <td data-card-key="starwars">1% de todas as compras</td>
+                  <td data-card-key="infinite">1% de todas as compras</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bonus em Parques Disney</th>
+                  <td data-card-key="signature">
+                    <span class="compareDot compareDot--off">Sem bonus extra</span>
+                  </td>
+                  <td data-card-key="starwars">
+                    <span class="compareDot compareDot--off">Sem bonus extra</span>
+                  </td>
+                  <td data-card-key="infinite">
+                    <span class="compareDot compareDot--on">2% em compras elegiveis</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Bonus na Viagem dos Sonhos</th>
+                  <td data-card-key="signature">
+                    <span class="compareDot compareDot--off">Sem bonus extra</span>
+                  </td>
+                  <td data-card-key="starwars">
+                    <span class="compareDot compareDot--off">Sem bonus extra</span>
+                  </td>
+                  <td data-card-key="infinite">
+                    <span class="compareDot compareDot--on">3% nas compras da plataforma</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Disney+ Padrao</th>
+                  <td data-card-key="signature"><span class="compareChip">Elegivel</span></td>
+                  <td data-card-key="starwars"><span class="compareChip">Elegivel</span></td>
+                  <td data-card-key="infinite"><span class="compareChip">Elegivel</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Plataforma Viagem dos Sonhos</th>
+                  <td data-card-key="signature"><span class="compareChip">Parcelamento em ate 18x</span></td>
+                  <td data-card-key="starwars"><span class="compareChip">Parcelamento em ate 18x</span></td>
+                  <td data-card-key="infinite"><span class="compareChip">Parcelamento em ate 18x</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Beneficios Visa</th>
+                  <td data-card-key="signature">Visa Signature</td>
+                  <td data-card-key="starwars">Visa Signature</td>
+                  <td data-card-key="infinite">Visa Infinite</td>
+                </tr>
+                <tr>
+                  <th scope="row">Salas VIP</th>
+                  <td data-card-key="signature">
+                    <span class="compareDot compareDot--off">Nao destacado na campanha</span>
+                  </td>
+                  <td data-card-key="starwars">
+                    <span class="compareDot compareDot--off">Nao destacado na campanha</span>
+                  </td>
+                  <td data-card-key="infinite">
+                    <span class="compareDot compareDot--on">4 acessos + 4 extras sob condicao</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Tema visual</th>
+                  <td data-card-key="signature">Mickey e amigos</td>
+                  <td data-card-key="starwars">Darth Vader</td>
+                  <td data-card-key="infinite">Disney premium</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="secao3" id="rodape">
+      <img class="secao3__personagem secao3__personagem--left" src="assets/magic-mickey.webp" alt="" aria-hidden="true" />
+      <img class="secao3__personagem secao3__personagem--right" src="assets/yoda.svg" alt="" aria-hidden="true" />
+      <div class="conteudoSec3">
+        <h2 class="secao3__titulo">Descubra a magia Disney<br />com os cart&otilde;es Bradesco</h2>
+        <h2>Descubra a magia Dinsey com um dos cartões Bradesco</h2>
+        <div class="botaoSecao3">
+          <img src="assets/arrow4.svg" alt="" />
+          <button class="botaoPrimario">Pe&ccedil;a o Seu</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="devArt">
+          <div class="logotipo">
+            <img src="assets/Logo LB.svg" alt="Logo Lu&atilde; Bastos" />
+            <div>
+              <h3>Lu&atilde; Bastos</h3>
+              <p>Projetos de Alto Valor</p>
+            </div>
+          </div>
+          <p class="creditos">&copy; Lu&atilde; Bastos - Todos os Direitos Reservados</p>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Cartoes Disney Bradesco</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="comparar.html">Comparar</a></li>
+          <li><a href="#rodape">Regulamentos</a></li>
+        </ul>
+      </nav>
+      <div class="brandSlot">
+        <a class="brandLink" href="index.html" aria-label="Voltar para a home">
+          <img src="assets/logo-bradesco-nav.webp" alt="Bradesco" class="logoBradesco" />
+        </a>
+      </div>
+      <div class="headerActions">
+        <img src="assets/lupa.svg" alt="" />
+        <img src="assets/usuario.svg" alt="" />
+      </div>
+      <button class="menuHamburguer" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <img src="assets/menu.svg" alt="" />
+      </button>
+    </header>
+
+    <div class="mobileMenu" id="mobile-menu" hidden>
+      <button class="mobileMenu__backdrop" type="button" data-mobile-menu-close aria-label="Fechar menu"></button>
+      <div class="mobileMenu__panel">
+        <div class="mobileMenu__panelHeader">
+          <span>Menu</span>
+          <button class="mobileMenu__close" type="button" data-mobile-menu-close aria-label="Fechar menu">×</button>
+        </div>
+        <nav class="mobileMenu__nav" aria-label="Menu mobile">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="comparar.html">Comparar</a>
+          <a href="#rodape">Regulamentos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="slides">
+      <div class="slide active">
+        <div class="imgCirc imgCirc--infinite" aria-hidden="true">
+          <img class="imgCirc__layer imgCirc__layer--bg" src="assets/funcocirculoazul.jpg" alt="" />
+          <span class="imgCirc__spark imgCirc__spark--one"></span>
+          <span class="imgCirc__spark imgCirc__spark--two"></span>
+          <span class="imgCirc__ring imgCirc__ring--outer"></span>
+          <span class="imgCirc__ring imgCirc__ring--inner"></span>
+        </div>
+        <div class="conteudo">
+          <div class="tituloSlide tituloSlide--duasPalavras">
+            <h1>Disney Infinite</h1>
+          </div>
+          <p>
+            Ganhe pontos em 1% de todas as compras,<br />2% nos Parques
+            Tem&aacute;ticos Disney<br />e 3% na Plataforma Viagem dos Sonhos.
+          </p>
+          <button class="botaoPrimario">Pe&ccedil;a o Seu</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/cartao-disney-visa-infinite.webp" alt="Cartao Disney Visa Infinite" />
+          <img class="imgNext" src="assets/Cartao_Disney_Visa_Signature_Mickey_e_amigos.webp" alt="Cartao Disney Visa Signature Mickey e Amigos" />
+          <img class="imgThird" src="assets/cartao-star-wars-visa-signature.webp" alt="Cartao Star Wars Visa Signature" />
+        </div>
+        <img class="pringlesFundo" src="assets/BBD.D-b465bbe4.png" alt="" />
+      </div>
+
+      <div class="slide">
+        <div class="imgCirc imgCirc--signature" aria-hidden="true">
+          <img class="imgCirc__layer imgCirc__layer--bg imgCirc__layer--boardwalk" src="assets/mickeypng.png" alt="" />
+          <span class="imgCirc__shine"></span>
+          <span class="imgCirc__ring imgCirc__ring--outer"></span>
+          <span class="imgCirc__ring imgCirc__ring--inner"></span>
+        </div>
+        <div class="conteudo">
+          <div class="tituloSlide tituloSlide--duasPalavras">
+            <h1>Disney Signature</h1>
+          </div>
+          <p>
+            Ganhe pontos em 1% de todas as compras<br />para resgatar produtos
+            licenciados Disney<br />e outras categorias especiais.
+          </p>
+          <button class="botaoPrimario">Pe&ccedil;a o Seu</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/Cartao_Disney_Visa_Signature_Mickey_e_amigos.webp" alt="Cartao Disney Visa Signature Mickey e Amigos" />
+          <img class="imgNext" src="assets/cartao dart infiniti.webp" alt="Cartao Star Wars Visa Signature" />
+          <img class="imgThird" src="assets/cartao-disney-visa-infinite.webp" alt="Cartao Disney Visa Infinite" />
+        </div>
+        <img class="pringlesFundo" src="assets/BBD.D-b465bbe4.png" alt="" />
+      </div>
+
+      <div class="slide">
+        <div class="imgCirc imgCirc--starwars" aria-hidden="true">
+          <img class="imgCirc__layer imgCirc__layer--vader" src="assets/dart-circulo.svg" alt="" />
+          <span class="imgCirc__ring imgCirc__ring--outer"></span>
+          <span class="imgCirc__ring imgCirc__ring--inner"></span>
+        </div>
+        <div class="conteudo">
+          <div class="tituloSlide tituloSlide--tresPalavras">
+            <h1>Star Wars Signature</h1>
+          </div>
+          <p>
+            Ganhe pontos em 1% de todas as compras<br />para resgatar produtos
+            licenciados Disney<br />e outras categorias especiais.
+          </p>
+          <button class="botaoPrimario">Pe&ccedil;a o Seu</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/cartao-star-wars-visa-signature.webp" alt="Cartao Star Wars Visa Signature" />
+          <img class="imgNext" src="assets/cartao-disney-visa-infinite.webp" alt="Cartao Disney Visa Infinite" />
+          <img class="imgThird" src="assets/Cartao_Disney_Visa_Signature_Mickey_e_amigos.webp" alt="Cartao Disney Visa Signature Mickey e Amigos" />
+        </div>
+        <img class="pringlesFundo" src="assets/BBD.D-b465bbe4.png" alt="" />
+      </div>
+
+      <div class="navSlides">
+        <ul class="bullets">
+          <li class="active"></li>
+          <li></li>
+          <li></li>
+        </ul>
+        <div class="botoesNav">
+          <button class="botaoPrev">
+            <img src="assets/setaPrev.svg" alt="" />
+          </button>
+          <button class="botaoNext">
+            <img src="assets/setaNext.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <section class="secao2" id="beneficios">
+      <div class="secao2__bg">
+        <img class="secao2__bg-stars" src="assets/fundo estrelado preto.webp" alt="" aria-hidden="true" />
+      </div>
+      <div class="linhaVetorial">
+        <svg
+          width="1822"
+          height="1966"
+          viewBox="0 0 1822 1966"
+          preserveAspectRatio="none"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M2.81006 121.88C410.43 162.27 811.3 47.43 1216.76 29.97C1326.25 25.26 1441.55 29.04 1536.48 83.8C1671.26 161.55 1732.76 322.16 1767.46 473.85C1784.65 549 1797.79 626.12 1791.39 702.95C1784.99 779.78 1757.37 857.01 1702.69 911.35C1602.94 1010.46 1447.41 1011.43 1316.83 998.26C1187.31 985.2 1058.55 954.78 935.01 914.07C809.51 872.72 686.91 820.33 556.43 796.06C487.09 783.16 413.45 778.81 347.83 804.66C235.64 848.85 171.95 974.21 166.65 1094.67C157.62 1299.92 298.29 1507.2 500.63 1558.23C603.15 1584.08 712.77 1564.79 810.71 1524.96C908.65 1485.14 997.16 1425.77 1085.9 1368.28C1231.61 1273.88 1484.6 1104.7 1642.32 1267.79C1693.89 1321.11 1718.09 1396.78 1719.69 1470.94C1720.54 1510.49 1714.96 1551.53 1694.05 1585.11C1667.49 1627.77 1619.55 1652.92 1570.97 1665.82C1484.86 1688.7 1393.67 1678.91 1305.24 1689.86C1151.95 1708.83 1060.48 1804.39 1080.83 1961.81"
+            stroke="white"
+            stroke-width="57"
+          />
+        </svg>
+      </div>
+
+      <div class="marquee">
+        <div class="marquee-inner">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 1440 400"
+            width="100%"
+            style="overflow: visible"
+            class="marquee-bg-svg"
+          >
+            <path
+              stroke="currentColor"
+              stroke-width="120"
+              stroke-linecap="round"
+              d="M-71 400 Q 100 50 720 190 Q 1000 250 1511 200"
+              fill="none"
+            />
+          </svg>
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 1400 400"
+            width="100%"
+            style="overflow: visible"
+            class="marquee-text-svg"
+          >
+            <defs>
+              <path
+                d="M-71 400 Q 100 50 720 190 Q 1000 250 1511 200"
+                id="curve"
+              />
+            </defs>
+            <text width="100%" style="transform: translate3d(0, 0, 0)">
+              <textPath
+                style="transform: translate3d(0, 0, 0)"
+                alignment-baseline="middle"
+                href="#curve"
+                startOffset="20%"
+              >
+                Conhe&ccedil;a os Bradesco Cart&otilde;es * Disney 2026
+              </textPath>
+            </text>
+          </svg>
+
+          <div class="marquee-overlay"></div>
+        </div>
+      </div>
+
+      <div class="beneficiosGrid">
+        <article class="beneficioCard beneficioCard--fidelidade">
+          <div class="beneficioCard__badge">
+            <img class="beneficioCard__icon" src="assets/icon-mickey.webp" alt="" />
+          </div>
+          <h3>Fidelidade Bradesco Disney</h3>
+          <p>
+            Ganhe pontos em 1% de todas as compras, 2% nos Parques
+            Tem&aacute;ticos Disney e 3% na Plataforma Viagem dos Sonhos.
+          </p>
+        </article>
+
+        <article class="beneficioCard beneficioCard--streaming">
+          <div class="beneficioCard__badge">
+            <img class="beneficioCard__icon" src="assets/icon-disney-plus.webp" alt="" />
+          </div>
+          <h3>Acesso ao streaming</h3>
+          <p>
+            Ative sua assinatura Disney+ Padr&atilde;o e concentre os gastos do
+            dia a dia no mesmo cart&atilde;o.
+          </p>
+        </article>
+
+        <article class="beneficioCard beneficioCard--plataforma">
+          <div class="beneficioCard__badge">
+            <img class="beneficioCard__icon" src="assets/icon-viagem.svg" alt="" />
+          </div>
+          <h3>Plataforma Viagem dos Sonhos</h3>
+          <p>
+            Organize passagem, Hot&eacute;is Resort Disney e ingressos dos
+            Parques Tem&aacute;ticos Disney em at&eacute; 18x sem juros.
+          </p>
+        </article>
+
+        <article class="beneficioCard beneficioCard--bradesco">
+          <div class="beneficioCard__badge">
+            <img class="beneficioCard__icon" src="assets/icon-bradesco.svg" alt="" />
+          </div>
+          <h3>Benef&iacute;cios Bradesco</h3>
+          <p>
+            Aproveite parcelamento especial, descontos em entretenimento,
+            restaurantes parceiros e ofertas exclusivas.
+          </p>
+        </article>
+
+        <article class="beneficioCard beneficioCard--visa">
+          <div class="beneficioCard__badge">
+            <img class="beneficioCard__icon" src="assets/icon-visa.svg" alt="" />
+          </div>
+          <h3>Benef&iacute;cios Visa</h3>
+          <p>
+            Tenha Sala VIP, seguro viagem, fast pass em aeroportos e o suporte
+            internacional da bandeira.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao3" id="rodape">
+      <img class="secao3__personagem secao3__personagem--left" src="assets/magic-mickey.webp" alt="" aria-hidden="true" />
+      <img class="secao3__personagem secao3__personagem--right" src="assets/yoda.svg" alt="" aria-hidden="true" />
+      <div class="conteudoSec3">
+        <h2 class="secao3__titulo">Descubra a magia Disney<br />com os cart&otilde;es Bradesco</h2>
+        <h2>Descubra a magia Dinsey com um dos cartões Bradesco</h2>
+        <div class="botaoSecao3">
+          <img src="assets/arrow4.svg" alt="" />
+          <button class="botaoPrimario">Pe&ccedil;a o Seu</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="devArt">
+          <div class="logotipo">
+            <img src="assets/Logo LB.svg" alt="Logo Lu&atilde; Bastos" />
+            <div>
+              <h3>Lu&atilde; Bastos</h3>
+              <p>Projetos de Alto Valor</p>
+            </div>
+          </div>
+          <p class="creditos">&copy; Lu&atilde; Bastos - Todos os Direitos Reservados</p>
+        </div>
+      </footer>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+  </body>
+</html>
